@@ -9,4 +9,4 @@ python3 -m unittest discover -s tests -v
 
 The validator checks structural rules, pinned GitHub Release URLs and integrity metadata syntax. It does not authenticate publishers. Production catalogs fail closed until trusted signature verification is added; fake signature strings or SHA digests cannot bypass that gate.
 
-CI validates only. Pages publishing and repository creation require the owner's reviewed remote setup. No token belongs in the client or catalog. Licensed under MIT; see `LICENSE`.
+CI validates only. Pages publishing and repository creation require the owner's reviewed remote setup. No token belongs in the client or catalog. Licensed under MITNC-1.0; see `LICENSE`.
